@@ -13,6 +13,7 @@
 
 ### 🔗 Connect With Me
 
-[![Email](https://shields.io)](mailto:admin@packeterror.space)
+[![Email](https://img.shields.io/badge/Email-admin%40packeterror.space-EA4335?logo=minutemailer&logoColor=white
+)](mailto:admin@packeterror.space)
 
 [![Matrix](https://img.shields.io/badge/Matrix-%40packeterror%3Amatrix.org-000000?logo=matrix)](https://matrix.to/#/@packeterror:matrix.org)
